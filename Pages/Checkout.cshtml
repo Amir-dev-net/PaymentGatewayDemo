@@ -1,0 +1,14 @@
+﻿@page
+@model MyApp.Namespace.CheckoutModel
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-danger">@Model.ErrorMessage</div>
+}
+else
+{
+    <h2>Redirecting to payment...</h2>
+}
